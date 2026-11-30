@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments
+venv/
+.venv/
+env/
+emvenv/
+
+# Generated milestone figures (the report's figures live in report/figures/)
+figures/*.png
+!figures/m0_warmup.png
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
