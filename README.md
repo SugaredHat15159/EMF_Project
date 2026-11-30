@@ -12,8 +12,8 @@ Simulation of a remote magnetic navigation catheter system, end to end: coil cur
 Requires Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/SugaredHat15159/EM_Project_CardiacAblation.git
-cd EM_Project_CardiacAblation
+git clone https://github.com/SugaredHat15159/EMF_Project.git
+cd EMF_Project
 pip install -r requirements.txt
 python run_demo.py
 ```
